@@ -1,0 +1,32 @@
+SHEBA-POINT/
+├── customer/
+│   ├── index.html
+│   ├── login.html
+│   ├── dashboard.html
+│   ├── services.html
+│   ├── my-requests.html
+│   ├── request-detail.html
+│   ├── request-success.html
+│   ├── pages/
+│   │   ├── birth-correction.html
+│   │   ├── nid-correction.html
+│   │   ├── birth-application.html
+│   │   ├── nid-application.html
+│   │   ├── nid-pdf.html
+│   │   ├── nid-server.html
+│   │   └── nid-recovery.html
+│   └── assets/
+│       ├── css/style.css
+│       └── js/app.js
+├── admin/
+│   ├── index.html
+│   ├── dashboard.html
+│   ├── requests.html
+│   ├── request-detail.html
+│   ├── services.html
+│   └── assets/
+│       ├── css/style.css
+│       └── js/admin.js
+├── shared/app-config.example.js
+├── run.bat
+└── README.md

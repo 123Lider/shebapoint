@@ -1,0 +1,19 @@
+{
+  "cleanUrls": false,
+  "rewrites": [
+    { "source": "/admin/sakib", "destination": "/portal/admin/index.html" },
+    { "source": "/admin/sakib/", "destination": "/portal/admin/index.html" },
+    { "source": "/admin/sakib/:path*", "destination": "/portal/admin/:path*" },
+    { "source": "/admin/:path*", "destination": "/portal/admin/:path*" },
+    { "source": "/user", "destination": "/portal/customer/index.html" },
+    { "source": "/user/:path*", "destination": "/portal/customer/:path*" },
+    { "source": "/customer", "destination": "/portal/customer/index.html" },
+    { "source": "/customer/:path*", "destination": "/portal/customer/:path*" },
+    { "source": "/portal/customer/pages/login.html", "destination": "/portal/customer/login.html" }
+  ],
+  "redirects": [
+    { "source": "/sheba-point/portal/customer", "destination": "/", "permanent": false },
+    { "source": "/sheba-point/portal/customer/:path*", "destination": "/portal/customer/:path*", "permanent": false },
+    { "source": "/sheba-point/portal/customer/pages/login.html", "destination": "/portal/customer/login.html", "permanent": false }
+  ]
+}
